@@ -1,0 +1,26 @@
+# 2つめの業種の見本の利用者(すべて架空)。パスワードは書かない。
+
+[[users]]
+login = "mori"
+display_name = "森 直子"
+role = "admin"
+
+[[users]]
+login = "ueda"
+display_name = "上田 剛"
+role = "lead"
+
+[[users]]
+login = "ono"
+display_name = "小野 恵"
+role = "staff"
+
+[[users]]
+login = "kimura"
+display_name = "木村 大輔"
+role = "staff"
+
+[[users]]
+login = "nishimura"
+display_name = "西村 楓"
+role = "viewer"

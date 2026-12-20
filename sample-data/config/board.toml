@@ -1,0 +1,128 @@
+# 見本の設定: 架空の会社「サンプル設備工事(架空)」の営業の案件台帳(空調・給排水などの設備工事)。
+# 会社・人・客先はすべて架空。tools/make_dev_data.py が書き出す(手で直したら、スクリプトも直す)。
+
+[board]
+name = "案件台帳(サンプル設備工事・架空)"
+approach_days = 3
+stale_days = 14
+page_size = 50
+
+[[fields]]
+key = "case_no"
+label = "案件番号"
+type = "key"
+required = true
+max_len = 20
+aliases = ["案件No", "案件NO", "No"]
+
+[[fields]]
+key = "title"
+label = "案件名"
+type = "text"
+required = true
+max_len = 60
+title = true
+aliases = ["件名", "工事名"]
+
+[[fields]]
+key = "customer"
+label = "客先"
+type = "text"
+required = true
+max_len = 40
+aliases = ["顧客", "得意先"]
+
+[[fields]]
+key = "owner"
+label = "担当"
+type = "owner"
+required = true
+aliases = ["担当者", "営業担当"]
+
+[[fields]]
+key = "status"
+label = "状態"
+type = "status"
+required = true
+aliases = ["ステータス", "進捗"]
+
+[[fields]]
+key = "amount"
+label = "見込み金額"
+type = "int_yen"
+required = false
+amount = true
+aliases = ["金額", "見込額"]
+
+[[fields]]
+key = "due"
+label = "次の期限"
+type = "date"
+required = false
+due = true
+aliases = ["期限"]
+
+[[fields]]
+key = "order_month"
+label = "受注予定月"
+type = "month"
+required = false
+aliases = ["受注月"]
+
+[[fields]]
+key = "rank"
+label = "確度"
+type = "choice"
+required = false
+choices = ["A", "B", "C"]
+
+[[fields]]
+key = "memo"
+label = "メモ"
+type = "longtext"
+required = false
+max_len = 500
+aliases = ["備考"]
+
+[statuses]
+order = ["引合い", "見積中", "提案中", "受注", "完了", "失注"]
+terminal = ["完了", "失注"]
+
+[[transitions]]
+from = "引合い"
+to = "見積中"
+
+[[transitions]]
+from = "見積中"
+to = "提案中"
+
+[[transitions]]
+from = "提案中"
+to = "受注"
+
+[[transitions]]
+from = "受注"
+to = "完了"
+
+[[transitions]]
+from = "引合い"
+to = "失注"
+
+[[transitions]]
+from = "見積中"
+to = "失注"
+
+[[transitions]]
+from = "提案中"
+to = "失注"
+
+[[back_transitions]]
+from = "提案中"
+to = "見積中"
+
+[[back_transitions]]
+from = "受注"
+to = "提案中"
+
+[summary]
+month_field = "order_month"

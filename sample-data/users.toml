@@ -1,0 +1,32 @@
+# 見本の利用者(すべて架空)。パスワードは書かない(demo が乱数で作り、画面に1回だけ出す)。
+# role: admin(管理者)/ lead(まとめ役)/ staff(担当)/ viewer(閲覧)
+
+[[users]]
+login = "takahashi"
+display_name = "高橋 誠"
+role = "admin"
+
+[[users]]
+login = "tanaka"
+display_name = "田中 美咲"
+role = "lead"
+
+[[users]]
+login = "sato"
+display_name = "佐藤 健"
+role = "staff"
+
+[[users]]
+login = "kato"
+display_name = "加藤 由美"
+role = "staff"
+
+[[users]]
+login = "ito"
+display_name = "伊藤 翔"
+role = "staff"
+
+[[users]]
+login = "nakamura"
+display_name = "中村 花子"
+role = "viewer"

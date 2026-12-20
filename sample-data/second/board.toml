@@ -1,0 +1,110 @@
+# 2つめの業種の見本: 架空の「サンプル管理会社(架空)」のマンション修繕の受付台帳。
+# 会社・人・物件はすべて架空。tools/make_second_business.py が書き出す。
+
+[board]
+name = "修繕受付台帳(サンプル管理会社・架空)"
+approach_days = 2
+stale_days = 7
+page_size = 50
+
+[[fields]]
+key = "receipt_no"
+label = "受付番号"
+type = "key"
+required = true
+max_len = 16
+aliases = ["受付No"]
+
+[[fields]]
+key = "property"
+label = "物件"
+type = "text"
+required = true
+max_len = 40
+aliases = ["物件名"]
+
+[[fields]]
+key = "room"
+label = "部屋"
+type = "text"
+required = false
+max_len = 10
+aliases = ["号室"]
+
+[[fields]]
+key = "request"
+label = "依頼内容"
+type = "text"
+required = true
+max_len = 60
+title = true
+aliases = ["内容"]
+
+[[fields]]
+key = "staff"
+label = "担当"
+type = "owner"
+required = true
+
+[[fields]]
+key = "state"
+label = "状態"
+type = "status"
+required = true
+
+[[fields]]
+key = "estimate"
+label = "概算"
+type = "int_yen"
+required = false
+amount = true
+aliases = ["概算金額"]
+
+[[fields]]
+key = "work_date"
+label = "作業予定日"
+type = "date"
+required = false
+due = true
+aliases = ["作業日"]
+
+[[fields]]
+key = "done_month"
+label = "完了予定月"
+type = "month"
+required = false
+
+[statuses]
+order = ["受付", "手配中", "作業予定", "完了", "取消"]
+terminal = ["完了", "取消"]
+
+[[transitions]]
+from = "受付"
+to = "手配中"
+
+[[transitions]]
+from = "手配中"
+to = "作業予定"
+
+[[transitions]]
+from = "作業予定"
+to = "完了"
+
+[[transitions]]
+from = "受付"
+to = "取消"
+
+[[transitions]]
+from = "手配中"
+to = "取消"
+
+[[transitions]]
+from = "作業予定"
+to = "取消"
+
+[[back_transitions]]
+from = "作業予定"
+to = "手配中"
+
+[summary]
+month_field = "done_month"

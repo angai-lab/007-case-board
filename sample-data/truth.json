@@ -1,0 +1,2842 @@
+{
+  "about": "サンプル設備工事(架空)の案件台帳の取り込みの見本と、その正解。tools/make_dev_data.py が仕込みの表から作る",
+  "generated_by": "tools/make_dev_data.py",
+  "config": "sample-data/config/board.toml",
+  "users": "sample-data/users.toml",
+  "file": "sample-data/cases.xlsx",
+  "sheet": "案件一覧",
+  "header_row": 3,
+  "data_first_row": 4,
+  "blank_rows_ignored": [
+    34
+  ],
+  "formula_rows": [
+    5
+  ],
+  "text_starting_with_equals_rows": [
+    30
+  ],
+  "import_date": "2026-12-28",
+  "first_import": {
+    "rows_total": 77,
+    "inserted": 58,
+    "same": 0,
+    "held": 19,
+    "held_by_kind": {
+      "invalid": 17,
+      "duplicate_in_file": 2
+    },
+    "amount_excel": 700102000,
+    "amount_checked": 700102000,
+    "held_rows": [
+      {
+        "row_no": 5,
+        "case_no": "SK-2026-002",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "数式で、Excel が保存した値が無い"
+          }
+        ],
+        "note": "金額が数式で、保存された値が無い(openpyxl は計算結果を保存できない)",
+        "amount_readable": null
+      },
+      {
+        "row_no": 8,
+        "case_no": "SK-2026-005",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "「〜」が付いた範囲の表記"
+          }
+        ],
+        "note": "金額「50万〜」は範囲",
+        "amount_readable": null
+      },
+      {
+        "row_no": 10,
+        "case_no": "SK-2026-007",
+        "kind": "invalid",
+        "columns": [
+          "担当",
+          "次の期限"
+        ],
+        "reasons": [
+          {
+            "column": "担当",
+            "why": "登録されていない担当"
+          },
+          {
+            "column": "次の期限",
+            "why": "あり得ない日付"
+          }
+        ],
+        "note": "担当が未登録で、期限もあり得ない(理由が2つ)",
+        "amount_readable": 22870000
+      },
+      {
+        "row_no": 11,
+        "case_no": null,
+        "kind": "invalid",
+        "columns": [
+          "案件番号"
+        ],
+        "reasons": [
+          {
+            "column": "案件番号",
+            "why": "必須が空"
+          }
+        ],
+        "note": "案件番号が空",
+        "amount_readable": 6070000
+      },
+      {
+        "row_no": 12,
+        "case_no": "SK-2026-008",
+        "kind": "duplicate_in_file",
+        "columns": [],
+        "reasons": [],
+        "note": "番号の重複(1つめ)",
+        "amount_readable": 16780000
+      },
+      {
+        "row_no": 19,
+        "case_no": "SK-2026-015",
+        "kind": "invalid",
+        "columns": [
+          "状態"
+        ],
+        "reasons": [
+          {
+            "column": "状態",
+            "why": "必須が空"
+          }
+        ],
+        "note": "状態が空",
+        "amount_readable": 14720000
+      },
+      {
+        "row_no": 28,
+        "case_no": "SK-2026-024",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "負の数"
+          }
+        ],
+        "note": "金額が負の数",
+        "amount_readable": null
+      },
+      {
+        "row_no": 31,
+        "case_no": "SK-2026-027",
+        "kind": "invalid",
+        "columns": [
+          "状態"
+        ],
+        "reasons": [
+          {
+            "column": "状態",
+            "why": "設定に無い状態"
+          }
+        ],
+        "note": "状態「検討中」は設定に無い",
+        "amount_readable": 2600000
+      },
+      {
+        "row_no": 42,
+        "case_no": "SK-2026-037",
+        "kind": "invalid",
+        "columns": [
+          "確度"
+        ],
+        "reasons": [
+          {
+            "column": "確度",
+            "why": "選択肢に無い"
+          }
+        ],
+        "note": "確度「S」は選択肢に無い",
+        "amount_readable": 3610000
+      },
+      {
+        "row_no": 44,
+        "case_no": "SK-2026-039",
+        "kind": "invalid",
+        "columns": [
+          "次の期限"
+        ],
+        "reasons": [
+          {
+            "column": "次の期限",
+            "why": "年が無い日付"
+          }
+        ],
+        "note": "期限「1月5日」は年が無い",
+        "amount_readable": 8250000
+      },
+      {
+        "row_no": 45,
+        "case_no": "SK-2026-040",
+        "kind": "invalid",
+        "columns": [
+          "案件名"
+        ],
+        "reasons": [
+          {
+            "column": "案件名",
+            "why": "60文字を超える"
+          }
+        ],
+        "note": "案件名が60文字を超える",
+        "amount_readable": 22490000
+      },
+      {
+        "row_no": 50,
+        "case_no": "SK-2026-045",
+        "kind": "invalid",
+        "columns": [
+          "受注予定月"
+        ],
+        "reasons": [
+          {
+            "column": "受注予定月",
+            "why": "年が無い月"
+          }
+        ],
+        "note": "受注予定月「3月」は年が無い",
+        "amount_readable": 2230000
+      },
+      {
+        "row_no": 52,
+        "case_no": "SK-2026-047",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "整数でない数値のセル"
+          }
+        ],
+        "note": "金額が整数でない数値のセル",
+        "amount_readable": null
+      },
+      {
+        "row_no": 58,
+        "case_no": "SK-2026-053",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "「約」が付いた曖昧な表記"
+          }
+        ],
+        "note": "金額「約100万」は曖昧",
+        "amount_readable": null
+      },
+      {
+        "row_no": 60,
+        "case_no": "SK-2026-055",
+        "kind": "invalid",
+        "columns": [
+          "次の期限"
+        ],
+        "reasons": [
+          {
+            "column": "次の期限",
+            "why": "あり得ない日付"
+          }
+        ],
+        "note": "期限「2027/2/30」はあり得ない日付",
+        "amount_readable": 22510000
+      },
+      {
+        "row_no": 63,
+        "case_no": "SK-2026-058",
+        "kind": "invalid",
+        "columns": [
+          "担当"
+        ],
+        "reasons": [
+          {
+            "column": "担当",
+            "why": "登録されていない担当"
+          }
+        ],
+        "note": "担当「鈴木 一郎」は登録されていない",
+        "amount_readable": 760000
+      },
+      {
+        "row_no": 69,
+        "case_no": "SK-2026-008",
+        "kind": "duplicate_in_file",
+        "columns": [],
+        "reasons": [],
+        "note": "番号の重複(2つめ)",
+        "amount_readable": 2690000
+      },
+      {
+        "row_no": 70,
+        "case_no": "SK-2026-064",
+        "kind": "invalid",
+        "columns": [
+          "客先"
+        ],
+        "reasons": [
+          {
+            "column": "客先",
+            "why": "必須が空"
+          }
+        ],
+        "note": "客先が空",
+        "amount_readable": 11410000
+      },
+      {
+        "row_no": 77,
+        "case_no": null,
+        "kind": "invalid",
+        "columns": [
+          "案件番号",
+          "案件名",
+          "客先",
+          "担当",
+          "状態"
+        ],
+        "reasons": [
+          {
+            "column": "案件番号",
+            "why": "必須が空"
+          },
+          {
+            "column": "案件名",
+            "why": "必須が空"
+          },
+          {
+            "column": "客先",
+            "why": "必須が空"
+          },
+          {
+            "column": "担当",
+            "why": "必須が空"
+          },
+          {
+            "column": "状態",
+            "why": "必須が空"
+          }
+        ],
+        "note": "メモだけの行。必須がすべて空",
+        "amount_readable": null
+      }
+    ],
+    "inserted_cases": [
+      {
+        "row_no": 4,
+        "case_no": "SK-2026-001",
+        "values": {
+          "case_no": "SK-2026-001",
+          "title": "青葉町マンション 冷温水発生機更新",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "kato",
+          "status": "完了",
+          "amount": null,
+          "due": "2026-12-20",
+          "order_month": "2027-01",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 6,
+        "case_no": "SK-2026-003",
+        "values": {
+          "case_no": "SK-2026-003",
+          "title": "さくら坂病院 換気設備改修",
+          "customer": "ひかり野市教育委員会(架空)",
+          "owner": "ito",
+          "status": "見積中",
+          "amount": 17760000,
+          "due": null,
+          "order_month": "2026-12",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 7,
+        "case_no": "SK-2026-004",
+        "values": {
+          "case_no": "SK-2026-004",
+          "title": "青葉町マンション 排水管高圧洗浄",
+          "customer": "架空ビル管理(架空)",
+          "owner": "kato",
+          "status": "引合い",
+          "amount": 2400000,
+          "due": "2027-01-24",
+          "order_month": "2027-01",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 9,
+        "case_no": "SK-2026-006",
+        "values": {
+          "case_no": "SK-2026-006",
+          "title": "港南倉庫 冷温水発生機更新",
+          "customer": "架空ビル管理(架空)",
+          "owner": "kato",
+          "status": "完了",
+          "amount": 23880000,
+          "due": "2026-12-25",
+          "order_month": "2026-12",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 13,
+        "case_no": "SK-2026-009",
+        "values": {
+          "case_no": "SK-2026-009",
+          "title": "港南倉庫 給排水管更新",
+          "customer": "架空ビル管理(架空)",
+          "owner": "kato",
+          "status": "受注",
+          "amount": 8730000,
+          "due": "2027-01-23",
+          "order_month": null,
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 14,
+        "case_no": "SK-2026-010",
+        "values": {
+          "case_no": "SK-2026-010",
+          "title": "さくら坂病院 冷温水発生機更新",
+          "customer": "若葉ホテルズ(架空)",
+          "owner": "kato",
+          "status": "提案中",
+          "amount": 11300000,
+          "due": "2027-02-07",
+          "order_month": "2027-03",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 15,
+        "case_no": "SK-2026-011",
+        "values": {
+          "case_no": "SK-2026-011",
+          "title": "つばめ通り商店会館 パッケージエアコン入替",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "kato",
+          "status": "受注",
+          "amount": 860000,
+          "due": "2026-12-26",
+          "order_month": null,
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 16,
+        "case_no": "SK-2026-012",
+        "values": {
+          "case_no": "SK-2026-012",
+          "title": "青葉町マンション パッケージエアコン入替",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "kato",
+          "status": "見積中",
+          "amount": 7870000,
+          "due": "2027-02-03",
+          "order_month": "2027-03",
+          "rank": null,
+          "memo": null
+        }
+      },
+      {
+        "row_no": 17,
+        "case_no": "SK-2026-013",
+        "values": {
+          "case_no": "SK-2026-013",
+          "title": "青葉町マンション 給排水管更新",
+          "customer": "さくら医療会(架空)",
+          "owner": "kato",
+          "status": "提案中",
+          "amount": null,
+          "due": "2026-12-25",
+          "order_month": "2027-03",
+          "rank": null,
+          "memo": null
+        }
+      },
+      {
+        "row_no": 18,
+        "case_no": "SK-2026-014",
+        "values": {
+          "case_no": "SK-2026-014",
+          "title": "東雲オフィス ポンプ交換",
+          "customer": "ひかり野市教育委員会(架空)",
+          "owner": "ito",
+          "status": "引合い",
+          "amount": 15690000,
+          "due": "2027-01-05",
+          "order_month": "2027-04",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 20,
+        "case_no": "SK-2026-016",
+        "values": {
+          "case_no": "SK-2026-016",
+          "title": "さくら坂病院 冷温水発生機更新",
+          "customer": "さくら医療会(架空)",
+          "owner": "tanaka",
+          "status": "受注",
+          "amount": 22080000,
+          "due": "2027-01-19",
+          "order_month": "2026-12",
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 21,
+        "case_no": "SK-2026-017",
+        "values": {
+          "case_no": "SK-2026-017",
+          "title": "さくら坂病院 排水管高圧洗浄",
+          "customer": "ひかり野市教育委員会(架空)",
+          "owner": "sato",
+          "status": "提案中",
+          "amount": 19200000,
+          "due": "2026-12-16",
+          "order_month": "2027-06",
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 22,
+        "case_no": "SK-2026-018",
+        "values": {
+          "case_no": "SK-2026-018",
+          "title": "みどり台ビル パッケージエアコン入替",
+          "customer": "サンプル商事(架空)",
+          "owner": "ito",
+          "status": "完了",
+          "amount": 13290000,
+          "due": "2026-12-31",
+          "order_month": "2027-02",
+          "rank": null,
+          "memo": null
+        }
+      },
+      {
+        "row_no": 23,
+        "case_no": "SK-2026-019",
+        "values": {
+          "case_no": "SK-2026-019",
+          "title": "朝日ヶ丘工場 空調更新工事",
+          "customer": "さくら医療会(架空)",
+          "owner": "ito",
+          "status": "引合い",
+          "amount": 7980000,
+          "due": "2027-01-18",
+          "order_month": "2027-02",
+          "rank": "B",
+          "memo": "現地調査済み。図面は客先から受領"
+        }
+      },
+      {
+        "row_no": 24,
+        "case_no": "SK-2026-020",
+        "values": {
+          "case_no": "SK-2026-020",
+          "title": "若葉台ホテル 衛生器具更新",
+          "customer": "サンプル商事(架空)",
+          "owner": "sato",
+          "status": "見積中",
+          "amount": 20590000,
+          "due": "2027-01-14",
+          "order_month": "2027-03",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 25,
+        "case_no": "SK-2026-021",
+        "values": {
+          "case_no": "SK-2026-021",
+          "title": "港南倉庫 排水管高圧洗浄",
+          "customer": "さくら医療会(架空)",
+          "owner": "kato",
+          "status": "提案中",
+          "amount": 4640000,
+          "due": "2027-02-27",
+          "order_month": "2027-01",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 26,
+        "case_no": "SK-2026-022",
+        "values": {
+          "case_no": "SK-2026-022",
+          "title": "さくら坂病院 消火ポンプ整備",
+          "customer": "若葉ホテルズ(架空)",
+          "owner": "sato",
+          "status": "提案中",
+          "amount": 1890000,
+          "due": "2027-01-16",
+          "order_month": null,
+          "rank": "C",
+          "memo": "前回工事の写真を共有済み"
+        }
+      },
+      {
+        "row_no": 27,
+        "case_no": "SK-2026-023",
+        "values": {
+          "case_no": "SK-2026-023",
+          "title": "東雲オフィス 換気設備改修",
+          "customer": "サンプル商事(架空)",
+          "owner": "tanaka",
+          "status": "見積中",
+          "amount": 13980000,
+          "due": null,
+          "order_month": "2027-03",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 29,
+        "case_no": "SK-2026-025",
+        "values": {
+          "case_no": "SK-2026-025",
+          "title": "ひかり野小学校 パッケージエアコン入替",
+          "customer": "みどり台不動産(架空)",
+          "owner": "ito",
+          "status": "見積中",
+          "amount": 11850000,
+          "due": "2027-02-06",
+          "order_month": "2027-02",
+          "rank": "B",
+          "memo": "現地調査済み。図面は客先から受領"
+        }
+      },
+      {
+        "row_no": 30,
+        "case_no": "SK-2026-026",
+        "values": {
+          "case_no": "SK-2026-026",
+          "title": "=空調更新(第2期) みどり台ビル",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "ito",
+          "status": "見積中",
+          "amount": 11130000,
+          "due": "2027-01-13",
+          "order_month": "2026-12",
+          "rank": null,
+          "memo": null
+        }
+      },
+      {
+        "row_no": 32,
+        "case_no": "SK-2026-028",
+        "values": {
+          "case_no": "SK-2026-028",
+          "title": "朝日ヶ丘工場 パッケージエアコン入替",
+          "customer": "サンプル商事(架空)",
+          "owner": "tanaka",
+          "status": "受注",
+          "amount": 23270000,
+          "due": "2027-01-12",
+          "order_month": "2027-01",
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 33,
+        "case_no": "SK-2026-029",
+        "values": {
+          "case_no": "SK-2026-029",
+          "title": "若葉台ホテル 排水管高圧洗浄",
+          "customer": "架空ビル管理(架空)",
+          "owner": "kato",
+          "status": "受注",
+          "amount": 17360000,
+          "due": "2027-01-14",
+          "order_month": "2027-01",
+          "rank": null,
+          "memo": null
+        }
+      },
+      {
+        "row_no": 35,
+        "case_no": "SK-2026-030",
+        "values": {
+          "case_no": "SK-2026-030",
+          "title": "しらかば保育園 換気設備改修",
+          "customer": "若葉ホテルズ(架空)",
+          "owner": "ito",
+          "status": "受注",
+          "amount": 10290000,
+          "due": "2026-01-05",
+          "order_month": "2027-02",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 36,
+        "case_no": "SK-2026-031",
+        "values": {
+          "case_no": "SK-2026-031",
+          "title": "つばめ通り商店会館 パッケージエアコン入替",
+          "customer": "港南ロジ(架空)",
+          "owner": "kato",
+          "status": "失注",
+          "amount": 18760000,
+          "due": "2027-02-03",
+          "order_month": "2027-01",
+          "rank": "B",
+          "memo": "現地調査は1月中旬。\n鍵は管理室で借りる"
+        }
+      },
+      {
+        "row_no": 37,
+        "case_no": "SK-2026-032",
+        "values": {
+          "case_no": "SK-2026-032",
+          "title": "さくら坂病院 冷温水発生機更新",
+          "customer": "港南ロジ(架空)",
+          "owner": "tanaka",
+          "status": "引合い",
+          "amount": 20700000,
+          "due": "2027-02-25",
+          "order_month": null,
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 38,
+        "case_no": "SK-2026-033",
+        "values": {
+          "case_no": "SK-2026-033",
+          "title": "若葉台ホテル 換気設備改修",
+          "customer": "ひかり野市教育委員会(架空)",
+          "owner": "sato",
+          "status": "見積中",
+          "amount": 9400000,
+          "due": "2027-02-05",
+          "order_month": "2027-03",
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 39,
+        "case_no": "SK-2026-034",
+        "values": {
+          "case_no": "SK-2026-034",
+          "title": "東雲オフィス 冷温水発生機更新",
+          "customer": "サンプル商事(架空)",
+          "owner": "ito",
+          "status": "受注",
+          "amount": 3970000,
+          "due": "2027-01-20",
+          "order_month": null,
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 40,
+        "case_no": "SK-2026-035",
+        "values": {
+          "case_no": "SK-2026-035",
+          "title": "東雲オフィス 消火ポンプ整備",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "ito",
+          "status": "失注",
+          "amount": 8840000,
+          "due": "2027-01-25",
+          "order_month": "2027-02",
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 41,
+        "case_no": "SK-2026-036",
+        "values": {
+          "case_no": "SK-2026-036",
+          "title": "ひかり野小学校 冷温水発生機更新",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "ito",
+          "status": "受注",
+          "amount": 15160000,
+          "due": "2027-02-14",
+          "order_month": "2026-12",
+          "rank": null,
+          "memo": "年度内の発注予定と聞いている"
+        }
+      },
+      {
+        "row_no": 43,
+        "case_no": "SK-2026-038",
+        "values": {
+          "case_no": "SK-2026-038",
+          "title": "ひかり野小学校 冷温水発生機更新",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "sato",
+          "status": "見積中",
+          "amount": 17010000,
+          "due": "2027-02-14",
+          "order_month": "2027-01",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 46,
+        "case_no": "SK-2026-041",
+        "values": {
+          "case_no": "SK-2026-041",
+          "title": "若葉台ホテル 受水槽交換",
+          "customer": "みどり台不動産(架空)",
+          "owner": "kato",
+          "status": "提案中",
+          "amount": 7730000,
+          "due": "2027-02-14",
+          "order_month": "2027-02",
+          "rank": "A",
+          "memo": "年度内の発注予定と聞いている"
+        }
+      },
+      {
+        "row_no": 47,
+        "case_no": "SK-2026-042",
+        "values": {
+          "case_no": "SK-2026-042",
+          "title": "さくら坂病院 給湯配管更新",
+          "customer": "架空ビル管理(架空)",
+          "owner": "sato",
+          "status": "提案中",
+          "amount": null,
+          "due": "2027-02-13",
+          "order_month": "2027-02",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 48,
+        "case_no": "SK-2026-043",
+        "values": {
+          "case_no": "SK-2026-043",
+          "title": "東雲オフィス 排水管高圧洗浄",
+          "customer": "若葉ホテルズ(架空)",
+          "owner": "ito",
+          "status": "見積中",
+          "amount": 4310000,
+          "due": "2027-01-22",
+          "order_month": "2027-03",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 49,
+        "case_no": "SK-2026-044",
+        "values": {
+          "case_no": "SK-2026-044",
+          "title": "つばめ通り商店会館 給排水管更新",
+          "customer": "サンプル商事(架空)",
+          "owner": "tanaka",
+          "status": "引合い",
+          "amount": 3500000,
+          "due": "2026-12-20",
+          "order_month": null,
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 51,
+        "case_no": "SK-2026-046",
+        "values": {
+          "case_no": "SK-2026-046",
+          "title": "ひかり野小学校 冷温水発生機更新",
+          "customer": "架空ビル管理(架空)",
+          "owner": "ito",
+          "status": "提案中",
+          "amount": 6740000,
+          "due": "2027-02-24",
+          "order_month": null,
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 53,
+        "case_no": "SK-2026-048",
+        "values": {
+          "case_no": "SK-2026-048",
+          "title": "ﾎﾟﾝﾌﾟ交換(ｻﾝﾌﾟﾙ棟)",
+          "customer": "みどり台不動産(架空)",
+          "owner": "kato",
+          "status": "引合い",
+          "amount": 7410000,
+          "due": "2027-02-02",
+          "order_month": "2027-06",
+          "rank": "A",
+          "memo": "年度内の発注予定と聞いている"
+        }
+      },
+      {
+        "row_no": 54,
+        "case_no": "SK-2026-049",
+        "values": {
+          "case_no": "SK-2026-049",
+          "title": "東雲オフィス 換気設備改修",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "sato",
+          "status": "提案中",
+          "amount": 4500000,
+          "due": "2027-02-15",
+          "order_month": "2027-06",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 55,
+        "case_no": "SK-2026-050",
+        "values": {
+          "case_no": "SK-2026-050",
+          "title": "みどり台ビル 冷温水発生機更新",
+          "customer": "サンプル商事(架空)",
+          "owner": "sato",
+          "status": "完了",
+          "amount": 790000,
+          "due": "2026-02-03",
+          "order_month": "2026-12",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 56,
+        "case_no": "SK-2026-051",
+        "values": {
+          "case_no": "SK-2026-051",
+          "title": "みどり台ビル 消火ポンプ整備",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "kato",
+          "status": "提案中",
+          "amount": 5410000,
+          "due": "2027-02-05",
+          "order_month": "2027-02",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 57,
+        "case_no": "SK-2026-052",
+        "values": {
+          "case_no": "SK-2026-052",
+          "title": "みどり台ビル 給排水管更新",
+          "customer": "サンプル商事(架空)",
+          "owner": "ito",
+          "status": "見積中",
+          "amount": 6710000,
+          "due": "2027-01-15",
+          "order_month": null,
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 59,
+        "case_no": "SK-2026-054",
+        "values": {
+          "case_no": "SK-2026-054",
+          "title": "さくら坂病院 給排水管更新",
+          "customer": "架空ビル管理(架空)",
+          "owner": "ito",
+          "status": "提案中",
+          "amount": 12680000,
+          "due": "2027-02-03",
+          "order_month": "2027-03",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 61,
+        "case_no": "SK-2026-056",
+        "values": {
+          "case_no": "SK-2026-056",
+          "title": "東雲オフィス 排水管高圧洗浄",
+          "customer": "みどり台不動産(架空)",
+          "owner": "kato",
+          "status": "見積中",
+          "amount": 1200000,
+          "due": "2027-01-05",
+          "order_month": "2027-01",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 62,
+        "case_no": "SK-2026-057",
+        "values": {
+          "case_no": "SK-2026-057",
+          "title": "さくら坂病院 排水管高圧洗浄",
+          "customer": "ひかり野市教育委員会(架空)",
+          "owner": "ito",
+          "status": "失注",
+          "amount": 19520000,
+          "due": "2027-01-10",
+          "order_month": "2027-06",
+          "rank": null,
+          "memo": "前回工事の写真を共有済み"
+        }
+      },
+      {
+        "row_no": 64,
+        "case_no": "SK-2026-059",
+        "values": {
+          "case_no": "SK-2026-059",
+          "title": "朝日ヶ丘工場 衛生器具更新",
+          "customer": "ひかり野市教育委員会(架空)",
+          "owner": "kato",
+          "status": "提案中",
+          "amount": null,
+          "due": "2027-01-15",
+          "order_month": "2027-06",
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 65,
+        "case_no": "SK-2026-060",
+        "values": {
+          "case_no": "SK-2026-060",
+          "title": "みどり台ビル パッケージエアコン入替",
+          "customer": "ひかり野市教育委員会(架空)",
+          "owner": "ito",
+          "status": "引合い",
+          "amount": 21910000,
+          "due": null,
+          "order_month": "2027-02",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 66,
+        "case_no": "SK-2026-061",
+        "values": {
+          "case_no": "SK-2026-061",
+          "title": "つばめ通り商店会館 換気設備改修",
+          "customer": "港南ロジ(架空)",
+          "owner": "kato",
+          "status": "引合い",
+          "amount": 11010000,
+          "due": "2027-02-05",
+          "order_month": "2027-02",
+          "rank": null,
+          "memo": "年度内の発注予定と聞いている"
+        }
+      },
+      {
+        "row_no": 67,
+        "case_no": "SK-2026-062",
+        "values": {
+          "case_no": "SK-2026-062",
+          "title": "港南倉庫 給排水管更新",
+          "customer": "若葉ホテルズ(架空)",
+          "owner": "ito",
+          "status": "見積中",
+          "amount": 8500000,
+          "due": "2027-02-15",
+          "order_month": "2027-02",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 68,
+        "case_no": "SK-2026-063",
+        "values": {
+          "case_no": "SK-2026-063",
+          "title": "港南倉庫 排水管高圧洗浄(小口)",
+          "customer": "サンプル商事(架空)",
+          "owner": "kato",
+          "status": "見積中",
+          "amount": 12000,
+          "due": "2027-03-01",
+          "order_month": "2027-04",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 71,
+        "case_no": "SK-2026-065",
+        "values": {
+          "case_no": "SK-2026-065",
+          "title": "港南倉庫 パッケージエアコン入替",
+          "customer": "若葉ホテルズ(架空)",
+          "owner": "sato",
+          "status": "受注",
+          "amount": 7110000,
+          "due": "2027-02-19",
+          "order_month": "2026-12",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 72,
+        "case_no": "SK-2026-066",
+        "values": {
+          "case_no": "SK-2026-066",
+          "title": "さくら坂病院 給排水管更新",
+          "customer": "サンプル商事(架空)",
+          "owner": "sato",
+          "status": "引合い",
+          "amount": 1200000,
+          "due": null,
+          "order_month": "2027-01",
+          "rank": "C",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 73,
+        "case_no": "SK-2026-067",
+        "values": {
+          "case_no": "SK-2026-067",
+          "title": "青葉町マンション パッケージエアコン入替",
+          "customer": "架空ビル管理(架空)",
+          "owner": "sato",
+          "status": "引合い",
+          "amount": 10470000,
+          "due": "2027-02-19",
+          "order_month": "2026-12",
+          "rank": null,
+          "memo": null
+        }
+      },
+      {
+        "row_no": 74,
+        "case_no": "SK-2026-068",
+        "values": {
+          "case_no": "SK-2026-068",
+          "title": "つばめ通り商店会館 消火ポンプ整備",
+          "customer": "港南ロジ(架空)",
+          "owner": "kato",
+          "status": "提案中",
+          "amount": 8880000,
+          "due": "2026-12-27",
+          "order_month": "2027-03",
+          "rank": null,
+          "memo": null
+        }
+      },
+      {
+        "row_no": 75,
+        "case_no": "SK-2026-069",
+        "values": {
+          "case_no": "SK-2026-069",
+          "title": "つばめ通り商店会館 ポンプ交換",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "sato",
+          "status": "見積中",
+          "amount": 6850000,
+          "due": "2026-12-23",
+          "order_month": "2027-03",
+          "rank": "A",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 76,
+        "case_no": "SK-2026-070",
+        "values": {
+          "case_no": "SK-2026-070",
+          "title": "みどり台ビル 衛生器具更新",
+          "customer": "架空ビル管理(架空)",
+          "owner": "ito",
+          "status": "見積中",
+          "amount": 800000,
+          "due": "2027-02-25",
+          "order_month": "2027-06",
+          "rank": null,
+          "memo": null
+        }
+      },
+      {
+        "row_no": 78,
+        "case_no": "SK-2026-071",
+        "values": {
+          "case_no": "SK-2026-071",
+          "title": "ひかり野小学校 給排水管更新",
+          "customer": "ひかり野市教育委員会(架空)",
+          "owner": "sato",
+          "status": "完了",
+          "amount": 21110000,
+          "due": "2026-12-17",
+          "order_month": "2027-03",
+          "rank": null,
+          "memo": "現地調査済み。図面は客先から受領"
+        }
+      },
+      {
+        "row_no": 79,
+        "case_no": "SK-2026-072",
+        "values": {
+          "case_no": "SK-2026-072",
+          "title": "さくら坂病院 衛生器具更新",
+          "customer": "サンプル商事(架空)",
+          "owner": "sato",
+          "status": "提案中",
+          "amount": 3000000,
+          "due": "2026-12-28",
+          "order_month": "2027-03",
+          "rank": "B",
+          "memo": null
+        }
+      },
+      {
+        "row_no": 80,
+        "case_no": "SK-2026-073",
+        "values": {
+          "case_no": "SK-2026-073",
+          "title": "さくら坂病院 冷温水発生機更新",
+          "customer": "青葉住宅管理(架空)",
+          "owner": "sato",
+          "status": "完了",
+          "amount": 17290000,
+          "due": "2027-01-22",
+          "order_month": "2027-03",
+          "rank": "C",
+          "memo": "現地調査済み。図面は客先から受領"
+        }
+      },
+      {
+        "row_no": 81,
+        "case_no": "SK-2026-074",
+        "values": {
+          "case_no": "SK-2026-074",
+          "title": "若葉台ホテル 消火ポンプ整備",
+          "customer": "ひかり野市教育委員会(架空)",
+          "owner": "kato",
+          "status": "完了",
+          "amount": 4590000,
+          "due": "2027-01-01",
+          "order_month": "2027-04",
+          "rank": "A",
+          "memo": null
+        }
+      }
+    ]
+  },
+  "summary": {
+    "month_field": "order_month",
+    "total": {
+      "count": 58,
+      "amount": 563112000
+    },
+    "by_status": {
+      "引合い": {
+        "count": 10,
+        "amount": 102270000
+      },
+      "見積中": {
+        "count": 15,
+        "amount": 137972000
+      },
+      "提案中": {
+        "count": 14,
+        "amount": 85970000
+      },
+      "受注": {
+        "count": 9,
+        "amount": 108830000
+      },
+      "完了": {
+        "count": 7,
+        "amount": 80950000
+      },
+      "失注": {
+        "count": 3,
+        "amount": 47120000
+      }
+    },
+    "by_owner": {
+      "ito": {
+        "count": 18,
+        "amount": 197130000
+      },
+      "kato": {
+        "count": 20,
+        "amount": 142042000
+      },
+      "sato": {
+        "count": 15,
+        "amount": 140410000
+      },
+      "tanaka": {
+        "count": 5,
+        "amount": 83530000
+      }
+    },
+    "by_month": {
+      "2026-12": {
+        "count": 8,
+        "amount": 108380000
+      },
+      "2027-01": {
+        "count": 9,
+        "amount": 85840000
+      },
+      "2027-02": {
+        "count": 11,
+        "amount": 106810000
+      },
+      "2027-03": {
+        "count": 13,
+        "amount": 137260000
+      },
+      "2027-04": {
+        "count": 3,
+        "amount": 20292000
+      },
+      "2027-06": {
+        "count": 6,
+        "amount": 51430000
+      },
+      "月なし": {
+        "count": 8,
+        "amount": 53100000
+      }
+    }
+  },
+  "morning": {
+    "primary_today": "2027-01-15",
+    "approach_days": 3,
+    "stale_days": 14,
+    "runs": [
+      {
+        "today": "2027-01-10",
+        "status_changed_on": "2026-12-28",
+        "days_since_change": 13,
+        "counts": {
+          "期限切れ": 10,
+          "期限間近": 2,
+          "止まったまま": 0
+        },
+        "by_owner": {
+          "ito": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-030",
+                "title": "しらかば保育園 換気設備改修",
+                "due": "2026-01-05",
+                "status": "受注",
+                "days_overdue": 370
+              },
+              {
+                "case_no": "SK-2026-014",
+                "title": "東雲オフィス ポンプ交換",
+                "due": "2027-01-05",
+                "status": "引合い",
+                "days_overdue": 5
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "SK-2026-026",
+                "title": "=空調更新(第2期) みどり台ビル",
+                "due": "2027-01-13",
+                "status": "見積中"
+              }
+            ],
+            "止まったまま": []
+          },
+          "kato": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-013",
+                "title": "青葉町マンション 給排水管更新",
+                "due": "2026-12-25",
+                "status": "提案中",
+                "days_overdue": 16
+              },
+              {
+                "case_no": "SK-2026-011",
+                "title": "つばめ通り商店会館 パッケージエアコン入替",
+                "due": "2026-12-26",
+                "status": "受注",
+                "days_overdue": 15
+              },
+              {
+                "case_no": "SK-2026-068",
+                "title": "つばめ通り商店会館 消火ポンプ整備",
+                "due": "2026-12-27",
+                "status": "提案中",
+                "days_overdue": 14
+              },
+              {
+                "case_no": "SK-2026-056",
+                "title": "東雲オフィス 排水管高圧洗浄",
+                "due": "2027-01-05",
+                "status": "見積中",
+                "days_overdue": 5
+              }
+            ],
+            "期限間近": [],
+            "止まったまま": []
+          },
+          "sato": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-017",
+                "title": "さくら坂病院 排水管高圧洗浄",
+                "due": "2026-12-16",
+                "status": "提案中",
+                "days_overdue": 25
+              },
+              {
+                "case_no": "SK-2026-069",
+                "title": "つばめ通り商店会館 ポンプ交換",
+                "due": "2026-12-23",
+                "status": "見積中",
+                "days_overdue": 18
+              },
+              {
+                "case_no": "SK-2026-072",
+                "title": "さくら坂病院 衛生器具更新",
+                "due": "2026-12-28",
+                "status": "提案中",
+                "days_overdue": 13
+              }
+            ],
+            "期限間近": [],
+            "止まったまま": []
+          },
+          "tanaka": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-044",
+                "title": "つばめ通り商店会館 給排水管更新",
+                "due": "2026-12-20",
+                "status": "引合い",
+                "days_overdue": 21
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "SK-2026-028",
+                "title": "朝日ヶ丘工場 パッケージエアコン入替",
+                "due": "2027-01-12",
+                "status": "受注"
+              }
+            ],
+            "止まったまま": []
+          }
+        }
+      },
+      {
+        "today": "2027-01-11",
+        "status_changed_on": "2026-12-28",
+        "days_since_change": 14,
+        "counts": {
+          "期限切れ": 10,
+          "期限間近": 4,
+          "止まったまま": 48
+        },
+        "by_owner": {
+          "ito": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-030",
+                "title": "しらかば保育園 換気設備改修",
+                "due": "2026-01-05",
+                "status": "受注",
+                "days_overdue": 371
+              },
+              {
+                "case_no": "SK-2026-014",
+                "title": "東雲オフィス ポンプ交換",
+                "due": "2027-01-05",
+                "status": "引合い",
+                "days_overdue": 6
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "SK-2026-026",
+                "title": "=空調更新(第2期) みどり台ビル",
+                "due": "2027-01-13",
+                "status": "見積中"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "SK-2026-030",
+                "title": "しらかば保育園 換気設備改修",
+                "due": "2026-01-05",
+                "status": "受注",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-014",
+                "title": "東雲オフィス ポンプ交換",
+                "due": "2027-01-05",
+                "status": "引合い",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-026",
+                "title": "=空調更新(第2期) みどり台ビル",
+                "due": "2027-01-13",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-052",
+                "title": "みどり台ビル 給排水管更新",
+                "due": "2027-01-15",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-019",
+                "title": "朝日ヶ丘工場 空調更新工事",
+                "due": "2027-01-18",
+                "status": "引合い",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-034",
+                "title": "東雲オフィス 冷温水発生機更新",
+                "due": "2027-01-20",
+                "status": "受注",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-043",
+                "title": "東雲オフィス 排水管高圧洗浄",
+                "due": "2027-01-22",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-054",
+                "title": "さくら坂病院 給排水管更新",
+                "due": "2027-02-03",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-025",
+                "title": "ひかり野小学校 パッケージエアコン入替",
+                "due": "2027-02-06",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-036",
+                "title": "ひかり野小学校 冷温水発生機更新",
+                "due": "2027-02-14",
+                "status": "受注",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-062",
+                "title": "港南倉庫 給排水管更新",
+                "due": "2027-02-15",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-046",
+                "title": "ひかり野小学校 冷温水発生機更新",
+                "due": "2027-02-24",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-070",
+                "title": "みどり台ビル 衛生器具更新",
+                "due": "2027-02-25",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-003",
+                "title": "さくら坂病院 換気設備改修",
+                "due": null,
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-060",
+                "title": "みどり台ビル パッケージエアコン入替",
+                "due": null,
+                "status": "引合い",
+                "days_unchanged": 14
+              }
+            ]
+          },
+          "kato": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-013",
+                "title": "青葉町マンション 給排水管更新",
+                "due": "2026-12-25",
+                "status": "提案中",
+                "days_overdue": 17
+              },
+              {
+                "case_no": "SK-2026-011",
+                "title": "つばめ通り商店会館 パッケージエアコン入替",
+                "due": "2026-12-26",
+                "status": "受注",
+                "days_overdue": 16
+              },
+              {
+                "case_no": "SK-2026-068",
+                "title": "つばめ通り商店会館 消火ポンプ整備",
+                "due": "2026-12-27",
+                "status": "提案中",
+                "days_overdue": 15
+              },
+              {
+                "case_no": "SK-2026-056",
+                "title": "東雲オフィス 排水管高圧洗浄",
+                "due": "2027-01-05",
+                "status": "見積中",
+                "days_overdue": 6
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "SK-2026-029",
+                "title": "若葉台ホテル 排水管高圧洗浄",
+                "due": "2027-01-14",
+                "status": "受注"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "SK-2026-013",
+                "title": "青葉町マンション 給排水管更新",
+                "due": "2026-12-25",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-011",
+                "title": "つばめ通り商店会館 パッケージエアコン入替",
+                "due": "2026-12-26",
+                "status": "受注",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-068",
+                "title": "つばめ通り商店会館 消火ポンプ整備",
+                "due": "2026-12-27",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-056",
+                "title": "東雲オフィス 排水管高圧洗浄",
+                "due": "2027-01-05",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-029",
+                "title": "若葉台ホテル 排水管高圧洗浄",
+                "due": "2027-01-14",
+                "status": "受注",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-059",
+                "title": "朝日ヶ丘工場 衛生器具更新",
+                "due": "2027-01-15",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-009",
+                "title": "港南倉庫 給排水管更新",
+                "due": "2027-01-23",
+                "status": "受注",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-004",
+                "title": "青葉町マンション 排水管高圧洗浄",
+                "due": "2027-01-24",
+                "status": "引合い",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-048",
+                "title": "ﾎﾟﾝﾌﾟ交換(ｻﾝﾌﾟﾙ棟)",
+                "due": "2027-02-02",
+                "status": "引合い",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-012",
+                "title": "青葉町マンション パッケージエアコン入替",
+                "due": "2027-02-03",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-051",
+                "title": "みどり台ビル 消火ポンプ整備",
+                "due": "2027-02-05",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-061",
+                "title": "つばめ通り商店会館 換気設備改修",
+                "due": "2027-02-05",
+                "status": "引合い",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-010",
+                "title": "さくら坂病院 冷温水発生機更新",
+                "due": "2027-02-07",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-041",
+                "title": "若葉台ホテル 受水槽交換",
+                "due": "2027-02-14",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-021",
+                "title": "港南倉庫 排水管高圧洗浄",
+                "due": "2027-02-27",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-063",
+                "title": "港南倉庫 排水管高圧洗浄(小口)",
+                "due": "2027-03-01",
+                "status": "見積中",
+                "days_unchanged": 14
+              }
+            ]
+          },
+          "sato": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-017",
+                "title": "さくら坂病院 排水管高圧洗浄",
+                "due": "2026-12-16",
+                "status": "提案中",
+                "days_overdue": 26
+              },
+              {
+                "case_no": "SK-2026-069",
+                "title": "つばめ通り商店会館 ポンプ交換",
+                "due": "2026-12-23",
+                "status": "見積中",
+                "days_overdue": 19
+              },
+              {
+                "case_no": "SK-2026-072",
+                "title": "さくら坂病院 衛生器具更新",
+                "due": "2026-12-28",
+                "status": "提案中",
+                "days_overdue": 14
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "SK-2026-020",
+                "title": "若葉台ホテル 衛生器具更新",
+                "due": "2027-01-14",
+                "status": "見積中"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "SK-2026-017",
+                "title": "さくら坂病院 排水管高圧洗浄",
+                "due": "2026-12-16",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-069",
+                "title": "つばめ通り商店会館 ポンプ交換",
+                "due": "2026-12-23",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-072",
+                "title": "さくら坂病院 衛生器具更新",
+                "due": "2026-12-28",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-020",
+                "title": "若葉台ホテル 衛生器具更新",
+                "due": "2027-01-14",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-022",
+                "title": "さくら坂病院 消火ポンプ整備",
+                "due": "2027-01-16",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-033",
+                "title": "若葉台ホテル 換気設備改修",
+                "due": "2027-02-05",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-042",
+                "title": "さくら坂病院 給湯配管更新",
+                "due": "2027-02-13",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-038",
+                "title": "ひかり野小学校 冷温水発生機更新",
+                "due": "2027-02-14",
+                "status": "見積中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-049",
+                "title": "東雲オフィス 換気設備改修",
+                "due": "2027-02-15",
+                "status": "提案中",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-065",
+                "title": "港南倉庫 パッケージエアコン入替",
+                "due": "2027-02-19",
+                "status": "受注",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-067",
+                "title": "青葉町マンション パッケージエアコン入替",
+                "due": "2027-02-19",
+                "status": "引合い",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-066",
+                "title": "さくら坂病院 給排水管更新",
+                "due": null,
+                "status": "引合い",
+                "days_unchanged": 14
+              }
+            ]
+          },
+          "tanaka": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-044",
+                "title": "つばめ通り商店会館 給排水管更新",
+                "due": "2026-12-20",
+                "status": "引合い",
+                "days_overdue": 22
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "SK-2026-028",
+                "title": "朝日ヶ丘工場 パッケージエアコン入替",
+                "due": "2027-01-12",
+                "status": "受注"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "SK-2026-044",
+                "title": "つばめ通り商店会館 給排水管更新",
+                "due": "2026-12-20",
+                "status": "引合い",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-028",
+                "title": "朝日ヶ丘工場 パッケージエアコン入替",
+                "due": "2027-01-12",
+                "status": "受注",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-016",
+                "title": "さくら坂病院 冷温水発生機更新",
+                "due": "2027-01-19",
+                "status": "受注",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-032",
+                "title": "さくら坂病院 冷温水発生機更新",
+                "due": "2027-02-25",
+                "status": "引合い",
+                "days_unchanged": 14
+              },
+              {
+                "case_no": "SK-2026-023",
+                "title": "東雲オフィス 換気設備改修",
+                "due": null,
+                "status": "見積中",
+                "days_unchanged": 14
+              }
+            ]
+          }
+        }
+      },
+      {
+        "today": "2027-01-15",
+        "status_changed_on": "2026-12-28",
+        "days_since_change": 18,
+        "counts": {
+          "期限切れ": 14,
+          "期限間近": 4,
+          "止まったまま": 48
+        },
+        "by_owner": {
+          "ito": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-030",
+                "title": "しらかば保育園 換気設備改修",
+                "due": "2026-01-05",
+                "status": "受注",
+                "days_overdue": 375
+              },
+              {
+                "case_no": "SK-2026-014",
+                "title": "東雲オフィス ポンプ交換",
+                "due": "2027-01-05",
+                "status": "引合い",
+                "days_overdue": 10
+              },
+              {
+                "case_no": "SK-2026-026",
+                "title": "=空調更新(第2期) みどり台ビル",
+                "due": "2027-01-13",
+                "status": "見積中",
+                "days_overdue": 2
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "SK-2026-052",
+                "title": "みどり台ビル 給排水管更新",
+                "due": "2027-01-15",
+                "status": "見積中"
+              },
+              {
+                "case_no": "SK-2026-019",
+                "title": "朝日ヶ丘工場 空調更新工事",
+                "due": "2027-01-18",
+                "status": "引合い"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "SK-2026-030",
+                "title": "しらかば保育園 換気設備改修",
+                "due": "2026-01-05",
+                "status": "受注",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-014",
+                "title": "東雲オフィス ポンプ交換",
+                "due": "2027-01-05",
+                "status": "引合い",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-026",
+                "title": "=空調更新(第2期) みどり台ビル",
+                "due": "2027-01-13",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-052",
+                "title": "みどり台ビル 給排水管更新",
+                "due": "2027-01-15",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-019",
+                "title": "朝日ヶ丘工場 空調更新工事",
+                "due": "2027-01-18",
+                "status": "引合い",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-034",
+                "title": "東雲オフィス 冷温水発生機更新",
+                "due": "2027-01-20",
+                "status": "受注",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-043",
+                "title": "東雲オフィス 排水管高圧洗浄",
+                "due": "2027-01-22",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-054",
+                "title": "さくら坂病院 給排水管更新",
+                "due": "2027-02-03",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-025",
+                "title": "ひかり野小学校 パッケージエアコン入替",
+                "due": "2027-02-06",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-036",
+                "title": "ひかり野小学校 冷温水発生機更新",
+                "due": "2027-02-14",
+                "status": "受注",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-062",
+                "title": "港南倉庫 給排水管更新",
+                "due": "2027-02-15",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-046",
+                "title": "ひかり野小学校 冷温水発生機更新",
+                "due": "2027-02-24",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-070",
+                "title": "みどり台ビル 衛生器具更新",
+                "due": "2027-02-25",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-003",
+                "title": "さくら坂病院 換気設備改修",
+                "due": null,
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-060",
+                "title": "みどり台ビル パッケージエアコン入替",
+                "due": null,
+                "status": "引合い",
+                "days_unchanged": 18
+              }
+            ]
+          },
+          "kato": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-013",
+                "title": "青葉町マンション 給排水管更新",
+                "due": "2026-12-25",
+                "status": "提案中",
+                "days_overdue": 21
+              },
+              {
+                "case_no": "SK-2026-011",
+                "title": "つばめ通り商店会館 パッケージエアコン入替",
+                "due": "2026-12-26",
+                "status": "受注",
+                "days_overdue": 20
+              },
+              {
+                "case_no": "SK-2026-068",
+                "title": "つばめ通り商店会館 消火ポンプ整備",
+                "due": "2026-12-27",
+                "status": "提案中",
+                "days_overdue": 19
+              },
+              {
+                "case_no": "SK-2026-056",
+                "title": "東雲オフィス 排水管高圧洗浄",
+                "due": "2027-01-05",
+                "status": "見積中",
+                "days_overdue": 10
+              },
+              {
+                "case_no": "SK-2026-029",
+                "title": "若葉台ホテル 排水管高圧洗浄",
+                "due": "2027-01-14",
+                "status": "受注",
+                "days_overdue": 1
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "SK-2026-059",
+                "title": "朝日ヶ丘工場 衛生器具更新",
+                "due": "2027-01-15",
+                "status": "提案中"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "SK-2026-013",
+                "title": "青葉町マンション 給排水管更新",
+                "due": "2026-12-25",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-011",
+                "title": "つばめ通り商店会館 パッケージエアコン入替",
+                "due": "2026-12-26",
+                "status": "受注",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-068",
+                "title": "つばめ通り商店会館 消火ポンプ整備",
+                "due": "2026-12-27",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-056",
+                "title": "東雲オフィス 排水管高圧洗浄",
+                "due": "2027-01-05",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-029",
+                "title": "若葉台ホテル 排水管高圧洗浄",
+                "due": "2027-01-14",
+                "status": "受注",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-059",
+                "title": "朝日ヶ丘工場 衛生器具更新",
+                "due": "2027-01-15",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-009",
+                "title": "港南倉庫 給排水管更新",
+                "due": "2027-01-23",
+                "status": "受注",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-004",
+                "title": "青葉町マンション 排水管高圧洗浄",
+                "due": "2027-01-24",
+                "status": "引合い",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-048",
+                "title": "ﾎﾟﾝﾌﾟ交換(ｻﾝﾌﾟﾙ棟)",
+                "due": "2027-02-02",
+                "status": "引合い",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-012",
+                "title": "青葉町マンション パッケージエアコン入替",
+                "due": "2027-02-03",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-051",
+                "title": "みどり台ビル 消火ポンプ整備",
+                "due": "2027-02-05",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-061",
+                "title": "つばめ通り商店会館 換気設備改修",
+                "due": "2027-02-05",
+                "status": "引合い",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-010",
+                "title": "さくら坂病院 冷温水発生機更新",
+                "due": "2027-02-07",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-041",
+                "title": "若葉台ホテル 受水槽交換",
+                "due": "2027-02-14",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-021",
+                "title": "港南倉庫 排水管高圧洗浄",
+                "due": "2027-02-27",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-063",
+                "title": "港南倉庫 排水管高圧洗浄(小口)",
+                "due": "2027-03-01",
+                "status": "見積中",
+                "days_unchanged": 18
+              }
+            ]
+          },
+          "sato": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-017",
+                "title": "さくら坂病院 排水管高圧洗浄",
+                "due": "2026-12-16",
+                "status": "提案中",
+                "days_overdue": 30
+              },
+              {
+                "case_no": "SK-2026-069",
+                "title": "つばめ通り商店会館 ポンプ交換",
+                "due": "2026-12-23",
+                "status": "見積中",
+                "days_overdue": 23
+              },
+              {
+                "case_no": "SK-2026-072",
+                "title": "さくら坂病院 衛生器具更新",
+                "due": "2026-12-28",
+                "status": "提案中",
+                "days_overdue": 18
+              },
+              {
+                "case_no": "SK-2026-020",
+                "title": "若葉台ホテル 衛生器具更新",
+                "due": "2027-01-14",
+                "status": "見積中",
+                "days_overdue": 1
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "SK-2026-022",
+                "title": "さくら坂病院 消火ポンプ整備",
+                "due": "2027-01-16",
+                "status": "提案中"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "SK-2026-017",
+                "title": "さくら坂病院 排水管高圧洗浄",
+                "due": "2026-12-16",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-069",
+                "title": "つばめ通り商店会館 ポンプ交換",
+                "due": "2026-12-23",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-072",
+                "title": "さくら坂病院 衛生器具更新",
+                "due": "2026-12-28",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-020",
+                "title": "若葉台ホテル 衛生器具更新",
+                "due": "2027-01-14",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-022",
+                "title": "さくら坂病院 消火ポンプ整備",
+                "due": "2027-01-16",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-033",
+                "title": "若葉台ホテル 換気設備改修",
+                "due": "2027-02-05",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-042",
+                "title": "さくら坂病院 給湯配管更新",
+                "due": "2027-02-13",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-038",
+                "title": "ひかり野小学校 冷温水発生機更新",
+                "due": "2027-02-14",
+                "status": "見積中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-049",
+                "title": "東雲オフィス 換気設備改修",
+                "due": "2027-02-15",
+                "status": "提案中",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-065",
+                "title": "港南倉庫 パッケージエアコン入替",
+                "due": "2027-02-19",
+                "status": "受注",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-067",
+                "title": "青葉町マンション パッケージエアコン入替",
+                "due": "2027-02-19",
+                "status": "引合い",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-066",
+                "title": "さくら坂病院 給排水管更新",
+                "due": null,
+                "status": "引合い",
+                "days_unchanged": 18
+              }
+            ]
+          },
+          "tanaka": {
+            "期限切れ": [
+              {
+                "case_no": "SK-2026-044",
+                "title": "つばめ通り商店会館 給排水管更新",
+                "due": "2026-12-20",
+                "status": "引合い",
+                "days_overdue": 26
+              },
+              {
+                "case_no": "SK-2026-028",
+                "title": "朝日ヶ丘工場 パッケージエアコン入替",
+                "due": "2027-01-12",
+                "status": "受注",
+                "days_overdue": 3
+              }
+            ],
+            "期限間近": [],
+            "止まったまま": [
+              {
+                "case_no": "SK-2026-044",
+                "title": "つばめ通り商店会館 給排水管更新",
+                "due": "2026-12-20",
+                "status": "引合い",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-028",
+                "title": "朝日ヶ丘工場 パッケージエアコン入替",
+                "due": "2027-01-12",
+                "status": "受注",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-016",
+                "title": "さくら坂病院 冷温水発生機更新",
+                "due": "2027-01-19",
+                "status": "受注",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-032",
+                "title": "さくら坂病院 冷温水発生機更新",
+                "due": "2027-02-25",
+                "status": "引合い",
+                "days_unchanged": 18
+              },
+              {
+                "case_no": "SK-2026-023",
+                "title": "東雲オフィス 換気設備改修",
+                "due": null,
+                "status": "見積中",
+                "days_unchanged": 18
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reimport": {
+    "file": "sample-data/cases_reimport.xlsx",
+    "precondition": "cases.xlsx を --commit で取り込んだ直後(保留は直さず・捨てずにそのまま)に取り込む",
+    "rows_total": 77,
+    "inserted": 0,
+    "same": 56,
+    "held": 21,
+    "held_by_kind": {
+      "invalid": 17,
+      "duplicate_in_file": 2,
+      "differs": 2
+    },
+    "amount_excel": 700402000,
+    "amount_checked": 700402000,
+    "differs_rows": [
+      {
+        "row_no": 76,
+        "case_no": "SK-2026-070",
+        "columns": [
+          "状態"
+        ]
+      },
+      {
+        "row_no": 79,
+        "case_no": "SK-2026-072",
+        "columns": [
+          "見込み金額"
+        ]
+      }
+    ],
+    "held_rows": [
+      {
+        "row_no": 5,
+        "case_no": "SK-2026-002",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "数式で、Excel が保存した値が無い"
+          }
+        ],
+        "note": "金額が数式で、保存された値が無い(openpyxl は計算結果を保存できない)",
+        "amount_readable": null
+      },
+      {
+        "row_no": 8,
+        "case_no": "SK-2026-005",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "「〜」が付いた範囲の表記"
+          }
+        ],
+        "note": "金額「50万〜」は範囲",
+        "amount_readable": null
+      },
+      {
+        "row_no": 10,
+        "case_no": "SK-2026-007",
+        "kind": "invalid",
+        "columns": [
+          "担当",
+          "次の期限"
+        ],
+        "reasons": [
+          {
+            "column": "担当",
+            "why": "登録されていない担当"
+          },
+          {
+            "column": "次の期限",
+            "why": "あり得ない日付"
+          }
+        ],
+        "note": "担当が未登録で、期限もあり得ない(理由が2つ)",
+        "amount_readable": 22870000
+      },
+      {
+        "row_no": 11,
+        "case_no": null,
+        "kind": "invalid",
+        "columns": [
+          "案件番号"
+        ],
+        "reasons": [
+          {
+            "column": "案件番号",
+            "why": "必須が空"
+          }
+        ],
+        "note": "案件番号が空",
+        "amount_readable": 6070000
+      },
+      {
+        "row_no": 12,
+        "case_no": "SK-2026-008",
+        "kind": "duplicate_in_file",
+        "columns": [],
+        "reasons": [],
+        "note": "番号の重複(1つめ)",
+        "amount_readable": 16780000
+      },
+      {
+        "row_no": 19,
+        "case_no": "SK-2026-015",
+        "kind": "invalid",
+        "columns": [
+          "状態"
+        ],
+        "reasons": [
+          {
+            "column": "状態",
+            "why": "必須が空"
+          }
+        ],
+        "note": "状態が空",
+        "amount_readable": 14720000
+      },
+      {
+        "row_no": 28,
+        "case_no": "SK-2026-024",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "負の数"
+          }
+        ],
+        "note": "金額が負の数",
+        "amount_readable": null
+      },
+      {
+        "row_no": 31,
+        "case_no": "SK-2026-027",
+        "kind": "invalid",
+        "columns": [
+          "状態"
+        ],
+        "reasons": [
+          {
+            "column": "状態",
+            "why": "設定に無い状態"
+          }
+        ],
+        "note": "状態「検討中」は設定に無い",
+        "amount_readable": 2600000
+      },
+      {
+        "row_no": 42,
+        "case_no": "SK-2026-037",
+        "kind": "invalid",
+        "columns": [
+          "確度"
+        ],
+        "reasons": [
+          {
+            "column": "確度",
+            "why": "選択肢に無い"
+          }
+        ],
+        "note": "確度「S」は選択肢に無い",
+        "amount_readable": 3610000
+      },
+      {
+        "row_no": 44,
+        "case_no": "SK-2026-039",
+        "kind": "invalid",
+        "columns": [
+          "次の期限"
+        ],
+        "reasons": [
+          {
+            "column": "次の期限",
+            "why": "年が無い日付"
+          }
+        ],
+        "note": "期限「1月5日」は年が無い",
+        "amount_readable": 8250000
+      },
+      {
+        "row_no": 45,
+        "case_no": "SK-2026-040",
+        "kind": "invalid",
+        "columns": [
+          "案件名"
+        ],
+        "reasons": [
+          {
+            "column": "案件名",
+            "why": "60文字を超える"
+          }
+        ],
+        "note": "案件名が60文字を超える",
+        "amount_readable": 22490000
+      },
+      {
+        "row_no": 50,
+        "case_no": "SK-2026-045",
+        "kind": "invalid",
+        "columns": [
+          "受注予定月"
+        ],
+        "reasons": [
+          {
+            "column": "受注予定月",
+            "why": "年が無い月"
+          }
+        ],
+        "note": "受注予定月「3月」は年が無い",
+        "amount_readable": 2230000
+      },
+      {
+        "row_no": 52,
+        "case_no": "SK-2026-047",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "整数でない数値のセル"
+          }
+        ],
+        "note": "金額が整数でない数値のセル",
+        "amount_readable": null
+      },
+      {
+        "row_no": 58,
+        "case_no": "SK-2026-053",
+        "kind": "invalid",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "「約」が付いた曖昧な表記"
+          }
+        ],
+        "note": "金額「約100万」は曖昧",
+        "amount_readable": null
+      },
+      {
+        "row_no": 60,
+        "case_no": "SK-2026-055",
+        "kind": "invalid",
+        "columns": [
+          "次の期限"
+        ],
+        "reasons": [
+          {
+            "column": "次の期限",
+            "why": "あり得ない日付"
+          }
+        ],
+        "note": "期限「2027/2/30」はあり得ない日付",
+        "amount_readable": 22510000
+      },
+      {
+        "row_no": 63,
+        "case_no": "SK-2026-058",
+        "kind": "invalid",
+        "columns": [
+          "担当"
+        ],
+        "reasons": [
+          {
+            "column": "担当",
+            "why": "登録されていない担当"
+          }
+        ],
+        "note": "担当「鈴木 一郎」は登録されていない",
+        "amount_readable": 760000
+      },
+      {
+        "row_no": 69,
+        "case_no": "SK-2026-008",
+        "kind": "duplicate_in_file",
+        "columns": [],
+        "reasons": [],
+        "note": "番号の重複(2つめ)",
+        "amount_readable": 2690000
+      },
+      {
+        "row_no": 70,
+        "case_no": "SK-2026-064",
+        "kind": "invalid",
+        "columns": [
+          "客先"
+        ],
+        "reasons": [
+          {
+            "column": "客先",
+            "why": "必須が空"
+          }
+        ],
+        "note": "客先が空",
+        "amount_readable": 11410000
+      },
+      {
+        "row_no": 76,
+        "case_no": "SK-2026-070",
+        "kind": "differs",
+        "columns": [
+          "状態"
+        ],
+        "reasons": [
+          {
+            "column": "状態",
+            "why": "台帳の値と違う"
+          }
+        ],
+        "note": "取り込みなおしで状態を変える行",
+        "amount_readable": 800000
+      },
+      {
+        "row_no": 77,
+        "case_no": null,
+        "kind": "invalid",
+        "columns": [
+          "案件番号",
+          "案件名",
+          "客先",
+          "担当",
+          "状態"
+        ],
+        "reasons": [
+          {
+            "column": "案件番号",
+            "why": "必須が空"
+          },
+          {
+            "column": "案件名",
+            "why": "必須が空"
+          },
+          {
+            "column": "客先",
+            "why": "必須が空"
+          },
+          {
+            "column": "担当",
+            "why": "必須が空"
+          },
+          {
+            "column": "状態",
+            "why": "必須が空"
+          }
+        ],
+        "note": "メモだけの行。必須がすべて空",
+        "amount_readable": null
+      },
+      {
+        "row_no": 79,
+        "case_no": "SK-2026-072",
+        "kind": "differs",
+        "columns": [
+          "見込み金額"
+        ],
+        "reasons": [
+          {
+            "column": "見込み金額",
+            "why": "台帳の値と違う"
+          }
+        ],
+        "note": "取り込みなおしで金額を変える行",
+        "amount_readable": 3300000
+      }
+    ]
+  }
+}

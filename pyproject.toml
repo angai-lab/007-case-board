@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "case-board"
+version = "0.1.0"
+description = "Excel の案件の管理表を取り込み、社内の数人〜20人がブラウザで同時に使える台帳にするローカルのツール"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+# defusedxml: 入れておくと openpyxl が自動で使い、細工された XML(巨大展開攻撃)からブックの読み込みを守る
+dependencies = ["openpyxl>=3.1.5,<4", "defusedxml>=0.7.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+case-board = "case_board.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# 画面の静的ファイル(index.html・app.js・app.css)をパッケージに含める。入れないと pip で入れた先で画面が出ない
+[tool.setuptools.package-data]
+case_board = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

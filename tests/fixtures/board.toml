@@ -1,0 +1,98 @@
+# テスト用の設定(架空)。見本の設定とは別の言葉を使い、src/ が設定の言葉に頼っていないことを確かめる
+[board]
+name = "テスト用の台帳"
+approach_days = 3
+stale_days = 14
+page_size = 2
+
+[[fields]]
+key = "no"
+label = "管理番号"
+type = "key"
+required = true
+max_len = 12
+aliases = ["No", "番号"]
+
+[[fields]]
+key = "subject"
+label = "件名"
+type = "text"
+required = true
+max_len = 40
+title = true
+
+[[fields]]
+key = "client"
+label = "顧客"
+type = "text"
+aliases = ["お客様"]
+
+[[fields]]
+key = "yen"
+label = "見込額"
+type = "int_yen"
+amount = true
+
+[[fields]]
+key = "deadline"
+label = "納期"
+type = "date"
+due = true
+
+[[fields]]
+key = "book_month"
+label = "計上月"
+type = "month"
+
+[[fields]]
+key = "kind"
+label = "区分"
+type = "choice"
+choices = ["新規", "既存"]
+
+[[fields]]
+key = "rep"
+label = "営業担当"
+type = "owner"
+required = true
+
+[[fields]]
+key = "stage"
+label = "進捗"
+type = "status"
+
+[[fields]]
+key = "remarks"
+label = "備考"
+type = "longtext"
+
+[statuses]
+order = ["引合", "見積済", "受注", "完了", "失注"]
+terminal = ["完了", "失注"]
+
+[[transitions]]
+from = "引合"
+to = "見積済"
+[[transitions]]
+from = "見積済"
+to = "受注"
+[[transitions]]
+from = "受注"
+to = "完了"
+[[transitions]]
+from = "引合"
+to = "失注"
+[[transitions]]
+from = "見積済"
+to = "失注"
+
+[[back_transitions]]
+from = "見積済"
+to = "引合"
+[[back_transitions]]
+from = "受注"
+to = "見積済"
+
+[summary]
+month_field = "book_month"
+

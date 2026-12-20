@@ -1,0 +1,983 @@
+{
+  "about": "2つめの業種(サンプル管理会社(架空)のマンション修繕の受付台帳)の見本と、その正解",
+  "generated_by": "tools/make_second_business.py",
+  "config": "sample-data/second/board.toml",
+  "users": "sample-data/second/users.toml",
+  "file": "sample-data/second/cases.xlsx",
+  "sheet": "受付",
+  "header_row": 1,
+  "data_first_row": 2,
+  "blank_rows_ignored": [
+    13
+  ],
+  "formula_rows": [],
+  "text_starting_with_equals_rows": [],
+  "import_date": "2027-02-01",
+  "first_import": {
+    "rows_total": 22,
+    "inserted": 16,
+    "same": 0,
+    "held": 6,
+    "held_by_kind": {
+      "duplicate_in_file": 2,
+      "invalid": 4
+    },
+    "amount_excel": 1825000,
+    "amount_checked": 1825000,
+    "held_rows": [
+      {
+        "row_no": 3,
+        "case_no": "UK-002",
+        "kind": "duplicate_in_file",
+        "columns": [],
+        "reasons": [],
+        "note": "番号の重複(2つめ)",
+        "amount_readable": 5000
+      },
+      {
+        "row_no": 5,
+        "case_no": "UK-002",
+        "kind": "duplicate_in_file",
+        "columns": [],
+        "reasons": [],
+        "note": "番号の重複(1つめ)",
+        "amount_readable": 75000
+      },
+      {
+        "row_no": 8,
+        "case_no": "UK-006",
+        "kind": "invalid",
+        "columns": [
+          "担当"
+        ],
+        "reasons": [
+          {
+            "column": "担当",
+            "why": "登録されていない担当"
+          }
+        ],
+        "note": "担当「山本」は登録されていない",
+        "amount_readable": 160000
+      },
+      {
+        "row_no": 10,
+        "case_no": "UK-008",
+        "kind": "invalid",
+        "columns": [
+          "状態"
+        ],
+        "reasons": [
+          {
+            "column": "状態",
+            "why": "設定に無い状態"
+          }
+        ],
+        "note": "状態「保留中」は設定に無い",
+        "amount_readable": 45000
+      },
+      {
+        "row_no": 19,
+        "case_no": "UK-016",
+        "kind": "invalid",
+        "columns": [
+          "作業予定日"
+        ],
+        "reasons": [
+          {
+            "column": "作業予定日",
+            "why": "年が無い日付"
+          }
+        ],
+        "note": "作業予定日「2月14日」は年が無い",
+        "amount_readable": 115000
+      },
+      {
+        "row_no": 23,
+        "case_no": "UK-020",
+        "kind": "invalid",
+        "columns": [
+          "概算"
+        ],
+        "reasons": [
+          {
+            "column": "概算",
+            "why": "「約」が付いた曖昧な表記"
+          }
+        ],
+        "note": "概算「約3万」は曖昧",
+        "amount_readable": null
+      }
+    ],
+    "inserted_cases": [
+      {
+        "row_no": 2,
+        "case_no": "UK-001",
+        "values": {
+          "receipt_no": "UK-001",
+          "property": "架空レジデンス港南(架空)",
+          "room": "305",
+          "request": "共用廊下の照明交換",
+          "staff": "kimura",
+          "state": "受付",
+          "estimate": 110000,
+          "work_date": "2027-02-09",
+          "done_month": "2027-03"
+        }
+      },
+      {
+        "row_no": 4,
+        "case_no": "UK-003",
+        "values": {
+          "receipt_no": "UK-003",
+          "property": "架空レジデンス港南(架空)",
+          "room": "203",
+          "request": "台所の水漏れ",
+          "staff": "kimura",
+          "state": "完了",
+          "estimate": 55000,
+          "work_date": "2027-02-19",
+          "done_month": "2027-03"
+        }
+      },
+      {
+        "row_no": 6,
+        "case_no": "UK-004",
+        "values": {
+          "receipt_no": "UK-004",
+          "property": "みどり台コーポ(架空)",
+          "room": "共用部",
+          "request": "給湯器の点火不良",
+          "staff": "ueda",
+          "state": "手配中",
+          "estimate": 90000,
+          "work_date": "2027-02-13",
+          "done_month": "2027-02"
+        }
+      },
+      {
+        "row_no": 7,
+        "case_no": "UK-005",
+        "values": {
+          "receipt_no": "UK-005",
+          "property": "架空レジデンス港南(架空)",
+          "room": "402",
+          "request": "浴室換気扇の異音",
+          "staff": "kimura",
+          "state": "作業予定",
+          "estimate": 50000,
+          "work_date": "2027-02-18",
+          "done_month": null
+        }
+      },
+      {
+        "row_no": 9,
+        "case_no": "UK-007",
+        "values": {
+          "receipt_no": "UK-007",
+          "property": "サンプルハイツ青葉(架空)",
+          "room": "305",
+          "request": "インターホン不良",
+          "staff": "kimura",
+          "state": "作業予定",
+          "estimate": 130000,
+          "work_date": "2027-02-14",
+          "done_month": null
+        }
+      },
+      {
+        "row_no": 11,
+        "case_no": "UK-009",
+        "values": {
+          "receipt_no": "UK-009",
+          "property": "架空レジデンス港南(架空)",
+          "room": "203",
+          "request": "エアコンの効きが悪い",
+          "staff": "ono",
+          "state": "完了",
+          "estimate": 155000,
+          "work_date": "2027-02-03",
+          "done_month": "2027-02"
+        }
+      },
+      {
+        "row_no": 12,
+        "case_no": "UK-010",
+        "values": {
+          "receipt_no": "UK-010",
+          "property": "架空レジデンス港南(架空)",
+          "room": "101",
+          "request": "給湯器の点火不良",
+          "staff": "kimura",
+          "state": "手配中",
+          "estimate": 105000,
+          "work_date": "2027-02-02",
+          "done_month": "2027-03"
+        }
+      },
+      {
+        "row_no": 14,
+        "case_no": "UK-011",
+        "values": {
+          "receipt_no": "UK-011",
+          "property": "みどり台コーポ(架空)",
+          "room": "共用部",
+          "request": "エアコンの効きが悪い",
+          "staff": "ueda",
+          "state": "手配中",
+          "estimate": 35000,
+          "work_date": "2027-02-07",
+          "done_month": null
+        }
+      },
+      {
+        "row_no": 15,
+        "case_no": "UK-012",
+        "values": {
+          "receipt_no": "UK-012",
+          "property": "架空レジデンス港南(架空)",
+          "room": "共用部",
+          "request": "給湯器の点火不良",
+          "staff": "ono",
+          "state": "受付",
+          "estimate": 100000,
+          "work_date": "2027-02-05",
+          "done_month": "2027-02"
+        }
+      },
+      {
+        "row_no": 16,
+        "case_no": "UK-013",
+        "values": {
+          "receipt_no": "UK-013",
+          "property": "みどり台コーポ(架空)",
+          "room": "203",
+          "request": "給湯器の点火不良",
+          "staff": "ono",
+          "state": "作業予定",
+          "estimate": 40000,
+          "work_date": "2027-02-09",
+          "done_month": "2027-02"
+        }
+      },
+      {
+        "row_no": 17,
+        "case_no": "UK-014",
+        "values": {
+          "receipt_no": "UK-014",
+          "property": "みどり台コーポ(架空)",
+          "room": "101",
+          "request": "エアコンの効きが悪い",
+          "staff": "kimura",
+          "state": "手配中",
+          "estimate": 115000,
+          "work_date": "2027-02-12",
+          "done_month": "2027-02"
+        }
+      },
+      {
+        "row_no": 18,
+        "case_no": "UK-015",
+        "values": {
+          "receipt_no": "UK-015",
+          "property": "みどり台コーポ(架空)",
+          "room": "203",
+          "request": "台所の水漏れ",
+          "staff": "kimura",
+          "state": "作業予定",
+          "estimate": 5000,
+          "work_date": "2027-02-15",
+          "done_month": "2027-02"
+        }
+      },
+      {
+        "row_no": 20,
+        "case_no": "UK-017",
+        "values": {
+          "receipt_no": "UK-017",
+          "property": "さくら坂パレス(架空)",
+          "room": "402",
+          "request": "排水の詰まり",
+          "staff": "ono",
+          "state": "受付",
+          "estimate": 35000,
+          "work_date": "2027-02-19",
+          "done_month": null
+        }
+      },
+      {
+        "row_no": 21,
+        "case_no": "UK-018",
+        "values": {
+          "receipt_no": "UK-018",
+          "property": "みどり台コーポ(架空)",
+          "room": "共用部",
+          "request": "排水の詰まり",
+          "staff": "ono",
+          "state": "受付",
+          "estimate": 80000,
+          "work_date": "2027-02-13",
+          "done_month": "2027-02"
+        }
+      },
+      {
+        "row_no": 22,
+        "case_no": "UK-019",
+        "values": {
+          "receipt_no": "UK-019",
+          "property": "みどり台コーポ(架空)",
+          "room": "402",
+          "request": "浴室換気扇の異音",
+          "staff": "ono",
+          "state": "受付",
+          "estimate": 175000,
+          "work_date": null,
+          "done_month": null
+        }
+      },
+      {
+        "row_no": 24,
+        "case_no": "UK-021",
+        "values": {
+          "receipt_no": "UK-021",
+          "property": "さくら坂パレス(架空)",
+          "room": "203",
+          "request": "台所の水漏れ",
+          "staff": "kimura",
+          "state": "受付",
+          "estimate": 145000,
+          "work_date": "2027-02-09",
+          "done_month": "2027-02"
+        }
+      }
+    ]
+  },
+  "summary": {
+    "month_field": "done_month",
+    "total": {
+      "count": 16,
+      "amount": 1425000
+    },
+    "by_status": {
+      "受付": {
+        "count": 6,
+        "amount": 645000
+      },
+      "手配中": {
+        "count": 4,
+        "amount": 345000
+      },
+      "作業予定": {
+        "count": 4,
+        "amount": 225000
+      },
+      "完了": {
+        "count": 2,
+        "amount": 210000
+      }
+    },
+    "by_owner": {
+      "kimura": {
+        "count": 8,
+        "amount": 715000
+      },
+      "ono": {
+        "count": 6,
+        "amount": 585000
+      },
+      "ueda": {
+        "count": 2,
+        "amount": 125000
+      }
+    },
+    "by_month": {
+      "2027-02": {
+        "count": 8,
+        "amount": 730000
+      },
+      "2027-03": {
+        "count": 3,
+        "amount": 270000
+      },
+      "月なし": {
+        "count": 5,
+        "amount": 425000
+      }
+    }
+  },
+  "morning": {
+    "primary_today": "2027-02-10",
+    "approach_days": 2,
+    "stale_days": 7,
+    "runs": [
+      {
+        "today": "2027-02-07",
+        "status_changed_on": "2027-02-01",
+        "days_since_change": 6,
+        "counts": {
+          "期限切れ": 2,
+          "期限間近": 4,
+          "止まったまま": 0
+        },
+        "by_owner": {
+          "kimura": {
+            "期限切れ": [
+              {
+                "case_no": "UK-010",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-02",
+                "status": "手配中",
+                "days_overdue": 5
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "UK-001",
+                "title": "共用廊下の照明交換",
+                "due": "2027-02-09",
+                "status": "受付"
+              },
+              {
+                "case_no": "UK-021",
+                "title": "台所の水漏れ",
+                "due": "2027-02-09",
+                "status": "受付"
+              }
+            ],
+            "止まったまま": []
+          },
+          "ono": {
+            "期限切れ": [
+              {
+                "case_no": "UK-012",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-05",
+                "status": "受付",
+                "days_overdue": 2
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "UK-013",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-09",
+                "status": "作業予定"
+              }
+            ],
+            "止まったまま": []
+          },
+          "ueda": {
+            "期限切れ": [],
+            "期限間近": [
+              {
+                "case_no": "UK-011",
+                "title": "エアコンの効きが悪い",
+                "due": "2027-02-07",
+                "status": "手配中"
+              }
+            ],
+            "止まったまま": []
+          }
+        }
+      },
+      {
+        "today": "2027-02-08",
+        "status_changed_on": "2027-02-01",
+        "days_since_change": 7,
+        "counts": {
+          "期限切れ": 3,
+          "期限間近": 3,
+          "止まったまま": 14
+        },
+        "by_owner": {
+          "kimura": {
+            "期限切れ": [
+              {
+                "case_no": "UK-010",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-02",
+                "status": "手配中",
+                "days_overdue": 6
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "UK-001",
+                "title": "共用廊下の照明交換",
+                "due": "2027-02-09",
+                "status": "受付"
+              },
+              {
+                "case_no": "UK-021",
+                "title": "台所の水漏れ",
+                "due": "2027-02-09",
+                "status": "受付"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "UK-010",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-02",
+                "status": "手配中",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-001",
+                "title": "共用廊下の照明交換",
+                "due": "2027-02-09",
+                "status": "受付",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-021",
+                "title": "台所の水漏れ",
+                "due": "2027-02-09",
+                "status": "受付",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-014",
+                "title": "エアコンの効きが悪い",
+                "due": "2027-02-12",
+                "status": "手配中",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-007",
+                "title": "インターホン不良",
+                "due": "2027-02-14",
+                "status": "作業予定",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-015",
+                "title": "台所の水漏れ",
+                "due": "2027-02-15",
+                "status": "作業予定",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-005",
+                "title": "浴室換気扇の異音",
+                "due": "2027-02-18",
+                "status": "作業予定",
+                "days_unchanged": 7
+              }
+            ]
+          },
+          "ono": {
+            "期限切れ": [
+              {
+                "case_no": "UK-012",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-05",
+                "status": "受付",
+                "days_overdue": 3
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "UK-013",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-09",
+                "status": "作業予定"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "UK-012",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-05",
+                "status": "受付",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-013",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-09",
+                "status": "作業予定",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-018",
+                "title": "排水の詰まり",
+                "due": "2027-02-13",
+                "status": "受付",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-017",
+                "title": "排水の詰まり",
+                "due": "2027-02-19",
+                "status": "受付",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-019",
+                "title": "浴室換気扇の異音",
+                "due": null,
+                "status": "受付",
+                "days_unchanged": 7
+              }
+            ]
+          },
+          "ueda": {
+            "期限切れ": [
+              {
+                "case_no": "UK-011",
+                "title": "エアコンの効きが悪い",
+                "due": "2027-02-07",
+                "status": "手配中",
+                "days_overdue": 1
+              }
+            ],
+            "期限間近": [],
+            "止まったまま": [
+              {
+                "case_no": "UK-011",
+                "title": "エアコンの効きが悪い",
+                "due": "2027-02-07",
+                "status": "手配中",
+                "days_unchanged": 7
+              },
+              {
+                "case_no": "UK-004",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-13",
+                "status": "手配中",
+                "days_unchanged": 7
+              }
+            ]
+          }
+        }
+      },
+      {
+        "today": "2027-02-10",
+        "status_changed_on": "2027-02-01",
+        "days_since_change": 9,
+        "counts": {
+          "期限切れ": 6,
+          "期限間近": 1,
+          "止まったまま": 14
+        },
+        "by_owner": {
+          "kimura": {
+            "期限切れ": [
+              {
+                "case_no": "UK-010",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-02",
+                "status": "手配中",
+                "days_overdue": 8
+              },
+              {
+                "case_no": "UK-001",
+                "title": "共用廊下の照明交換",
+                "due": "2027-02-09",
+                "status": "受付",
+                "days_overdue": 1
+              },
+              {
+                "case_no": "UK-021",
+                "title": "台所の水漏れ",
+                "due": "2027-02-09",
+                "status": "受付",
+                "days_overdue": 1
+              }
+            ],
+            "期限間近": [
+              {
+                "case_no": "UK-014",
+                "title": "エアコンの効きが悪い",
+                "due": "2027-02-12",
+                "status": "手配中"
+              }
+            ],
+            "止まったまま": [
+              {
+                "case_no": "UK-010",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-02",
+                "status": "手配中",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-001",
+                "title": "共用廊下の照明交換",
+                "due": "2027-02-09",
+                "status": "受付",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-021",
+                "title": "台所の水漏れ",
+                "due": "2027-02-09",
+                "status": "受付",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-014",
+                "title": "エアコンの効きが悪い",
+                "due": "2027-02-12",
+                "status": "手配中",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-007",
+                "title": "インターホン不良",
+                "due": "2027-02-14",
+                "status": "作業予定",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-015",
+                "title": "台所の水漏れ",
+                "due": "2027-02-15",
+                "status": "作業予定",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-005",
+                "title": "浴室換気扇の異音",
+                "due": "2027-02-18",
+                "status": "作業予定",
+                "days_unchanged": 9
+              }
+            ]
+          },
+          "ono": {
+            "期限切れ": [
+              {
+                "case_no": "UK-012",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-05",
+                "status": "受付",
+                "days_overdue": 5
+              },
+              {
+                "case_no": "UK-013",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-09",
+                "status": "作業予定",
+                "days_overdue": 1
+              }
+            ],
+            "期限間近": [],
+            "止まったまま": [
+              {
+                "case_no": "UK-012",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-05",
+                "status": "受付",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-013",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-09",
+                "status": "作業予定",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-018",
+                "title": "排水の詰まり",
+                "due": "2027-02-13",
+                "status": "受付",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-017",
+                "title": "排水の詰まり",
+                "due": "2027-02-19",
+                "status": "受付",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-019",
+                "title": "浴室換気扇の異音",
+                "due": null,
+                "status": "受付",
+                "days_unchanged": 9
+              }
+            ]
+          },
+          "ueda": {
+            "期限切れ": [
+              {
+                "case_no": "UK-011",
+                "title": "エアコンの効きが悪い",
+                "due": "2027-02-07",
+                "status": "手配中",
+                "days_overdue": 3
+              }
+            ],
+            "期限間近": [],
+            "止まったまま": [
+              {
+                "case_no": "UK-011",
+                "title": "エアコンの効きが悪い",
+                "due": "2027-02-07",
+                "status": "手配中",
+                "days_unchanged": 9
+              },
+              {
+                "case_no": "UK-004",
+                "title": "給湯器の点火不良",
+                "due": "2027-02-13",
+                "status": "手配中",
+                "days_unchanged": 9
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reimport": {
+    "file": "sample-data/second/cases_reimport.xlsx",
+    "precondition": "cases.xlsx を --commit で取り込んだ直後(保留は直さず・捨てずにそのまま)に取り込む",
+    "rows_total": 22,
+    "inserted": 0,
+    "same": 14,
+    "held": 8,
+    "held_by_kind": {
+      "duplicate_in_file": 2,
+      "invalid": 4,
+      "differs": 2
+    },
+    "amount_excel": 1825000,
+    "amount_checked": 1825000,
+    "differs_rows": [
+      {
+        "row_no": 15,
+        "case_no": "UK-012",
+        "columns": [
+          "担当"
+        ]
+      },
+      {
+        "row_no": 18,
+        "case_no": "UK-015",
+        "columns": [
+          "作業予定日"
+        ]
+      }
+    ],
+    "held_rows": [
+      {
+        "row_no": 3,
+        "case_no": "UK-002",
+        "kind": "duplicate_in_file",
+        "columns": [],
+        "reasons": [],
+        "note": "番号の重複(2つめ)",
+        "amount_readable": 5000
+      },
+      {
+        "row_no": 5,
+        "case_no": "UK-002",
+        "kind": "duplicate_in_file",
+        "columns": [],
+        "reasons": [],
+        "note": "番号の重複(1つめ)",
+        "amount_readable": 75000
+      },
+      {
+        "row_no": 8,
+        "case_no": "UK-006",
+        "kind": "invalid",
+        "columns": [
+          "担当"
+        ],
+        "reasons": [
+          {
+            "column": "担当",
+            "why": "登録されていない担当"
+          }
+        ],
+        "note": "担当「山本」は登録されていない",
+        "amount_readable": 160000
+      },
+      {
+        "row_no": 10,
+        "case_no": "UK-008",
+        "kind": "invalid",
+        "columns": [
+          "状態"
+        ],
+        "reasons": [
+          {
+            "column": "状態",
+            "why": "設定に無い状態"
+          }
+        ],
+        "note": "状態「保留中」は設定に無い",
+        "amount_readable": 45000
+      },
+      {
+        "row_no": 15,
+        "case_no": "UK-012",
+        "kind": "differs",
+        "columns": [
+          "担当"
+        ],
+        "reasons": [
+          {
+            "column": "担当",
+            "why": "台帳の値と違う"
+          }
+        ],
+        "note": "取り込みなおしで担当を変える行",
+        "amount_readable": 100000
+      },
+      {
+        "row_no": 18,
+        "case_no": "UK-015",
+        "kind": "differs",
+        "columns": [
+          "作業予定日"
+        ],
+        "reasons": [
+          {
+            "column": "作業予定日",
+            "why": "台帳の値と違う"
+          }
+        ],
+        "note": "取り込みなおしで作業予定日を変える行",
+        "amount_readable": 5000
+      },
+      {
+        "row_no": 19,
+        "case_no": "UK-016",
+        "kind": "invalid",
+        "columns": [
+          "作業予定日"
+        ],
+        "reasons": [
+          {
+            "column": "作業予定日",
+            "why": "年が無い日付"
+          }
+        ],
+        "note": "作業予定日「2月14日」は年が無い",
+        "amount_readable": 115000
+      },
+      {
+        "row_no": 23,
+        "case_no": "UK-020",
+        "kind": "invalid",
+        "columns": [
+          "概算"
+        ],
+        "reasons": [
+          {
+            "column": "概算",
+            "why": "「約」が付いた曖昧な表記"
+          }
+        ],
+        "note": "概算「約3万」は曖昧",
+        "amount_readable": null
+      }
+    ]
+  }
+}
